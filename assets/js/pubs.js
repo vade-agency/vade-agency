@@ -3,6 +3,20 @@
 // puis copier un bloc ci-dessous en haut de la liste.
 window.PUBS = [
   {
+    id: "cafe-pluie-king-tower",
+    titre: "Café sous la pluie",
+    accroche: "Sous une pluie battante, l'on peut se délecter d'un bon café du haut de The King Tower. Gombe, au bord du fleuve : la ville sous la pluie, le calme en plus. Excellente semaine à tous !",
+    langue: "Français",
+    wa: "Bonjour Vade Agency, j'ai vu votre vidéo « Café sous la pluie ». Je souhaite des informations sur The King Tower.",
+  },
+  {
+    id: "vade-na-lola",
+    titre: "Vade na Lola",
+    accroche: "Vade Agency vend partout ! Et si un jour il n'y a plus de place sur terre… on ira jusqu'au ciel. On rigole, hein ! Blague à part : sur terre aussi, on a de belles adresses.",
+    langue: "Lingala, sous-titré en français",
+    wa: "Bonjour Vade Agency, j'ai vu votre vidéo « Vade na Lola » 😂. Je souhaite des informations sur vos projets.",
+  },
+  {
     id: "king-tower-1960",
     titre: "King Tower, un saut dans le passé",
     accroche: "Avenue Wagenia, au bord du fleuve : en 1960 le quartier s'appelait encore Kalina. 66 ans plus tard, une nouvelle page s'écrit au même endroit. Même adresse, nouvelle histoire.",
